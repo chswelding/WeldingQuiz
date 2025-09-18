@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welding 1 Gold 2 Quiz</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f4;
+            transition: background 0.5s ease; /* Smooth transition for background change */
+        }
+        .quiz-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        .quiz-title {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            font-size: 24px;
+            font-weight: bold;
+            color: #b8860b;
+        }
+        .question {
+            margin-bottom: 20px;
+        }
+        .question p {
+            font-weight: bold;
+        }
+        .options label {
+            display: block;
+            margin: 10px 0;
+            font-size: 16px;
+        }
+        .submit-btn {
+            background-color: #b8860b;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .submit-btn:hover {
+            background-color: #8b6508;
+        }
+        #result {
+            margin-top: 20px;
+            font-size: 18px;
+            font-weight: bold;
+            display: none;
+        }
+        .gradient-background {
+            background: linear-gradient(135deg, #808080, #000000); /* Gray to black gradient */
+            min-height: 100vh; /* Full viewport height */
+        }
+    </style>
+</head>
+<body>
+    <div class="quiz-title">Welding 1 Gold 2 Quiz</div>
+    <div class="quiz-container">
+        <form id="quizForm">
+            <div class="question">
+                <p>1. What is the primary purpose of wearing a welding helmet?</p>
+                <div class="options">
+                    <label><input type="radio" name="q1" value="A"> A) To enhance visibility of the weld pool</label>
+                    <label><input type="radio" name="q1" value="B"> B) To protect the eyes and face from arc rays and sparks</label>
+                    <label><input type="radio" name="q1" value="C"> C) To keep the head warm in cold environments</label>
+                    <label><input type="radio" name="q1" value="D"> D) To reduce noise exposure</label>
+                </div>
+            </div>
+            <div class="question">
+                <p>2. Which type of gloves should be worn during welding to ensure safety?</p>
+                <div class="options">
+                    <label><input type="radio" name="q2" value="A"> A) Cotton gloves</label>
+                    <label><input type="radio" name="q2" value="B"> B) Leather welding gloves</label>
+                    <label><input type="radio" name="q2" value="C"> C) Rubber gloves</label>
+                    <label><input type="radio" name="q2" value="D"> D) Disposable latex gloves</label>
+                </div>
+            </div>
+            <div class="question">
+                <p>3. What gas, commonly produced during welding, can displace oxygen and pose an asphyxiation risk in confined spaces?</p>
+                <div class="options">
+                    <label><input type="radio" name="q3" value="A"> A) Nitrogen</label>
+                    <label><input type="radio" name="q3" value="B"> B) Carbon dioxide</label>
+                    <label><input type="radio" name="q3" value="C"> C) Argon</label>
+                    <label><input type="radio" name="q3" value="D"> D) Oxygen</label>
+                </div>
+            </div>
+            <div class="question">
+                <p>4. What should you do to prevent electrical shock while welding?</p>
+                <div class="options">
+                    <label><input type="radio" name="q4" value="A"> A) Wear wet gloves to improve grip</label>
+                    <label><input type="radio" name="q4" value="B"> B) Ensure all equipment is properly grounded</label>
+                    <label><input type="radio" name="q4" value="C"> C) Use a welding machine without a ground wire</label>
+                    <label><input type="radio" name="q4" value="D"> D) Weld in standing water for better conductivity</label>
+                </div>
+            </div>
+            <div class="question">
+                <p>5. Which type of clothing is most appropriate for welding to prevent burns?</p>
+                <div class="options">
+                    <label><input type="radio" name="q5" value="A"> A) Polyester or synthetic fabrics</label>
+                    <label><input type="radio" name="q5" value="B"> B) Loose-fitting cotton shirts</label>
+                    <label><input type="radio" name="q5" value="C"> C) Flame-resistant, tightly woven fabrics</label>
+                    <label><input type="radio" name="q5" value="D"> D) Short-sleeved shirts for ventilation</label>
+                </div>
+            </div>
+            <div class="question">
+                <p>6. What should be used to protect nearby workers or materials from welding sparks and spatter?</p>
+                <div class="options">
+                    <label><input type="radio" name="q6" value="A"> A) Plastic sheets</label>
+                    <label><input type="radio" name="q6" value="B"> B) Welding screens or curtains</label>
+                    <label><input type="radio" name="q6" value="C"> C) Cardboard barriers</label>
+                    <label><input type="radio" name="q6" value="D"> D) Open space with no barriers</label>
+                </div>
+            </div>
+            <div class="question">
+                <p>7. What is a key step to ensure proper ventilation during welding?</p>
+                <div class="options">
+                    <label><input type="radio" name="q7" value="A"> A) Welding in a completely enclosed room</label>
+                    <label><input type="radio" name="q7" value="B"> B) Using local exhaust ventilation or fume extractors</label>
+                    <label><input type="radio" name="q7" value="C"> C) Relying solely on a fan to blow fumes away</label>
+                    <label><input type="radio" name="q7" value="D"> D) Holding your breath during welding</label>
+                </div>
+            </div>
+            <div class="question">
+                <p>8. What should you check before starting a welding job to prevent fire hazards?</p>
+                <div class="options">
+                    <label><input type="radio" name="q8" value="A"> A) The color of the welding rod</label>
+                    <label><input type="radio" name="q8" value="B"> B) The presence of flammable materials nearby</label>
+                    <label><input type="radio" name="q8" value="C"> C) The temperature of the welding machine</label>
+                    <label><input type="radio" name="q8" value="D"> D) The brand of the welding helmet</label>
+                </div>
+            </div>
+            <div class="question">
+                <p>9. What is the recommended action if you experience symptoms like dizziness or nausea while welding?</p>
+                <div class="options">
+                    <label><input type="radio" name="q9" value="A"> A) Continue welding to finish the job quickly</label>
+                    <label><input type="radio" name="q9" value="B"> B) Stop welding and move to a well-ventilated area</label>
+                    <label><input type="radio" name="q9" value="C"> C) Drink water and keep welding</label>
+                    <label><input type="radio" name="q9" value="D"> D) Ignore the symptoms as they are normal</label>
+                </div>
+            </div>
+            <div class="question">
+                <p>10. Which type of eye protection is necessary when chipping or grinding weld slag?</p>
+                <div class="options">
+                    <label><input type="radio" name="q10" value="A"> A) Sunglasses</label>
+                    <label><input type="radio" name="q10" value="B"> B) Safety glasses with side shields</label>
+                    <label><input type="radio" name="q10" value="C"> C) No eye protection is needed</label>
+                    <label><input type="radio" name="q10" value="D"> D) A welding helmet with a dark lens</label>
+                </div>
+            </div>
+            <button type="submit" class="submit-btn">Submit Quiz</button>
+        </form>
+        <div id="result"></div>
+    </div>
+
+    <script>
+        document.getElementById('quizForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+            
+            const answers = {
+                q1: 'B',
+                q2: 'B',
+                q3: 'C',
+                q4: 'B',
+                q5: 'C',
+                q6: 'B',
+                q7: 'B',
+                q8: 'B',
+                q9: 'B',
+                q10: 'B'
+            };
+
+            let correctCount = 0;
+            const totalQuestions = 10;
+
+            for (let i = 1; i <= totalQuestions; i++) {
+                const selectedAnswer = document.querySelector(`input[name="q${i}"]:checked`);
+                if (selectedAnswer && selectedAnswer.value === answers[`q${i}`]) {
+                    correctCount++;
+                }
+            }
+
+            // Reset all radio buttons
+            const radioButtons = document.querySelectorAll('input[type="radio"]');
+            radioButtons.forEach(radio => radio.checked = false);
+
+            // Change background to gray-to-black gradient
+            document.body.classList.add('gradient-background');
+
+            // Display result
+            const percentage = (correctCount / totalQuestions) * 100;
+            const resultDiv = document.getElementById('result');
+            resultDiv.style.display = 'block';
+            resultDiv.innerHTML = `You got ${correctCount} out of ${totalQuestions} questions correct! (${percentage.toFixed(2)}%)`;
+        });
+    </script>
+</body>
+</html>
